@@ -2,76 +2,82 @@
 import React from 'react';
 import CalculusVisualizer from '@/components/CalculusVisualizer';
 import ConceptExplainer from '@/components/ConceptExplainer';
+import TechExplainer from '@/components/TechExplainer';
 import { Card, CardContent } from '@/components/ui/card';
 import { Badge } from '@/components/ui/badge';
 
 const Index = () => {
   return (
-    <div className="min-h-screen bg-gradient-to-br from-blue-50 via-purple-50 to-amber-50">
+    <div className="min-h-screen hero-gradient">
       <div className="container mx-auto px-4 py-8 space-y-12">
-        {/* Hero Section */}
-        <div className="text-center space-y-6 py-12">
-          <div className="space-y-4">
-            <h1 className="text-5xl md:text-6xl font-bold math-gradient bg-clip-text text-transparent animate-fade-in">
-              Calculus Visualization
+        {/* Enhanced Hero Section */}
+        <div className="text-center space-y-8 py-16">
+          <div className="space-y-6">
+            <h1 className="text-6xl md:text-8xl font-bold text-white drop-shadow-2xl animate-fade-in">
+              🧮 Calculus Visualization
             </h1>
-            <h2 className="text-2xl md:text-3xl font-semibold text-gray-700 animate-fade-in">
-              Derivatives & Tangent Lines
+            <h2 className="text-3xl md:text-4xl font-semibold text-white/90 animate-fade-in animate-bounce-slow">
+              ✨ Derivatives & Tangent Lines ✨
             </h2>
           </div>
           
-          <p className="text-lg md:text-xl text-muted-foreground max-w-4xl mx-auto leading-relaxed animate-fade-in">
-            Discover the beauty of calculus through interactive visualizations. Explore how derivatives work, 
-            understand tangent lines, and see mathematics come to life with real-time calculations and 
-            stunning visual representations.
+          <p className="text-xl md:text-2xl text-white/80 max-w-5xl mx-auto leading-relaxed animate-fade-in font-medium">
+            🚀 اس پروجیکٹ میں آپ calculus کے concepts کو interactive visualization کے ذریعے سیکھ سکتے ہیں۔ 
+            یہ React, TypeScript, اور Tailwind CSS کے ساتھ بنایا گیا ہے - جو HTML/CSS/Bootstrap سے کہیں زیادہ طاقتور ہے! 
+            📊 Real-time graphs اور calculations کے ساتھ mathematics کو دیکھیں!
           </p>
 
-          <div className="flex flex-wrap justify-center gap-4 mt-8">
-            <Badge className="bg-math-primary text-white px-4 py-2 text-sm">Interactive Graphs</Badge>
-            <Badge className="bg-math-secondary text-white px-4 py-2 text-sm">Real-time Calculations</Badge>
-            <Badge className="bg-math-accent text-white px-4 py-2 text-sm">Step-by-step Learning</Badge>
-            <Badge className="bg-math-success text-white px-4 py-2 text-sm">Multiple Functions</Badge>
+          <div className="flex flex-wrap justify-center gap-6 mt-10">
+            <Badge className="math-gradient-blue text-white px-6 py-3 text-lg font-semibold">📈 Interactive Graphs</Badge>
+            <Badge className="math-gradient-purple text-white px-6 py-3 text-lg font-semibold">⚡ Real-time Calculations</Badge>
+            <Badge className="math-gradient-green text-white px-6 py-3 text-lg font-semibold">🎓 Step-by-step Learning</Badge>
+            <Badge className="math-gradient-orange text-white px-6 py-3 text-lg font-semibold">🔧 Multiple Functions</Badge>
           </div>
         </div>
 
-        {/* Features Overview */}
-        <div className="grid grid-cols-1 md:grid-cols-3 gap-6 mb-12">
-          <Card className="function-card animate-scale-in">
-            <CardContent className="p-6 text-center space-y-3">
-              <div className="w-12 h-12 mx-auto bg-math-primary rounded-full flex items-center justify-center text-white text-xl font-bold">
-                📈
+        {/* Enhanced Features Overview */}
+        <div className="grid grid-cols-1 md:grid-cols-3 gap-8 mb-16">
+          <Card className="function-card interactive-card animate-scale-in">
+            <CardContent className="p-8 text-center space-y-4">
+              <div className="w-16 h-16 mx-auto math-gradient-blue rounded-full flex items-center justify-center text-white text-3xl font-bold">
+                📊
               </div>
-              <h3 className="text-lg font-semibold">Interactive Visualization</h3>
-              <p className="text-sm text-muted-foreground">
-                Move your mouse across function graphs to see tangent lines and derivatives change in real-time
+              <h3 className="text-2xl font-bold">Interactive Visualization</h3>
+              <p className="text-base text-muted-foreground leading-relaxed">
+                Mouse کو graph پر move کریں اور real-time میں tangent lines اور derivatives کی changes دیکھیں
               </p>
             </CardContent>
           </Card>
 
-          <Card className="function-card animate-scale-in">
-            <CardContent className="p-6 text-center space-y-3">
-              <div className="w-12 h-12 mx-auto bg-math-secondary rounded-full flex items-center justify-center text-white text-xl font-bold">
-                🧮
+          <Card className="function-card interactive-card animate-scale-in">
+            <CardContent className="p-8 text-center space-y-4">
+              <div className="w-16 h-16 mx-auto math-gradient-purple rounded-full flex items-center justify-center text-white text-3xl font-bold">
+                ⚡
               </div>
-              <h3 className="text-lg font-semibold">Live Calculations</h3>
-              <p className="text-sm text-muted-foreground">
-                See derivative values, slopes, and coordinates calculated instantly as you explore different points
+              <h3 className="text-2xl font-bold">Live Calculations</h3>
+              <p className="text-base text-muted-foreground leading-relaxed">
+                Derivative values, slopes, اور coordinates فوری طور پر calculate ہو کر display ہوتے ہیں
               </p>
             </CardContent>
           </Card>
 
-          <Card className="function-card animate-scale-in">
-            <CardContent className="p-6 text-center space-y-3">
-              <div className="w-12 h-12 mx-auto bg-math-accent rounded-full flex items-center justify-center text-white text-xl font-bold">
-                🎓
+          <Card className="function-card interactive-card animate-scale-in">
+            <CardContent className="p-8 text-center space-y-4">
+              <div className="w-16 h-16 mx-auto math-gradient-green rounded-full flex items-center justify-center text-white text-3xl font-bold">
+                🧠
               </div>
-              <h3 className="text-lg font-semibold">Learn Step-by-Step</h3>
-              <p className="text-sm text-muted-foreground">
-                Comprehensive explanations of calculus concepts with practical examples and applications
+              <h3 className="text-2xl font-bold">Learn Step-by-Step</h3>
+              <p className="text-base text-muted-foreground leading-relaxed">
+                Calculus concepts کی تفصیلی وضاحت practical examples اور applications کے ساتھ
               </p>
             </CardContent>
           </Card>
         </div>
+
+        {/* Technology Explanation */}
+        <section className="animate-fade-in">
+          <TechExplainer />
+        </section>
 
         {/* Main Visualizer */}
         <section className="animate-fade-in">
@@ -83,20 +89,21 @@ const Index = () => {
           <ConceptExplainer />
         </section>
 
-        {/* Footer */}
-        <footer className="text-center py-8 border-t border-border">
-          <div className="space-y-4">
-            <h3 className="text-xl font-semibold">Ready to Master Calculus?</h3>
-            <p className="text-muted-foreground max-w-2xl mx-auto">
-              This interactive tool makes calculus concepts visual and intuitive. Use it to understand 
-              derivatives, explore tangent lines, and build your mathematical intuition through hands-on learning.
+        {/* Enhanced Footer */}
+        <footer className="text-center py-12 border-t-2 border-white/20 bg-white/10 backdrop-blur-lg rounded-2xl">
+          <div className="space-y-6">
+            <h3 className="text-3xl font-bold text-white">🎯 Ready to Master Calculus?</h3>
+            <p className="text-white/80 max-w-3xl mx-auto text-lg leading-relaxed">
+              یہ interactive tool calculus concepts کو visual اور intuitive بناتا ہے۔ اسے استعمال کر کے 
+              derivatives کو سمجھیں، tangent lines explore کریں، اور hands-on learning کے ذریعے 
+              mathematical intuition بنائیں۔
             </p>
-            <div className="flex justify-center space-x-4 text-sm text-muted-foreground">
-              <span>Built with React & TypeScript</span>
+            <div className="flex flex-wrap justify-center gap-6 text-lg text-white/70">
+              <span className="flex items-center gap-2">⚛️ Built with React & TypeScript</span>
               <span>•</span>
-              <span>Interactive Canvas Graphics</span>
+              <span className="flex items-center gap-2">🎨 Interactive Canvas Graphics</span>
               <span>•</span>
-              <span>Real-time Mathematical Calculations</span>
+              <span className="flex items-center gap-2">🧮 Real-time Mathematical Calculations</span>
             </div>
           </div>
         </footer>
