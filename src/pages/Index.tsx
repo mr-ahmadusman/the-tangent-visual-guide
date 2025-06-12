@@ -22,9 +22,9 @@ const Index = () => {
           </div>
           
           <p className="text-xl md:text-2xl text-white/80 max-w-5xl mx-auto leading-relaxed animate-fade-in font-medium">
-            🚀 اس پروجیکٹ میں آپ calculus کے concepts کو interactive visualization کے ذریعے سیکھ سکتے ہیں۔ 
-            یہ React, TypeScript, اور Tailwind CSS کے ساتھ بنایا گیا ہے - جو HTML/CSS/Bootstrap سے کہیں زیادہ طاقتور ہے! 
-            📊 Real-time graphs اور calculations کے ساتھ mathematics کو دیکھیں!
+            🚀 In this project, you can learn calculus concepts through interactive visualization. 
+            Built with React, TypeScript, and Tailwind CSS - much more powerful than HTML/CSS/Bootstrap! 
+            📊 See mathematics come alive with real-time graphs and calculations!
           </p>
 
           <div className="flex flex-wrap justify-center gap-6 mt-10">
@@ -44,7 +44,7 @@ const Index = () => {
               </div>
               <h3 className="text-2xl font-bold">Interactive Visualization</h3>
               <p className="text-base text-muted-foreground leading-relaxed">
-                Mouse کو graph پر move کریں اور real-time میں tangent lines اور derivatives کی changes دیکھیں
+                Move your mouse over the graph and see tangent lines and derivatives change in real-time
               </p>
             </CardContent>
           </Card>
@@ -56,7 +56,7 @@ const Index = () => {
               </div>
               <h3 className="text-2xl font-bold">Live Calculations</h3>
               <p className="text-base text-muted-foreground leading-relaxed">
-                Derivative values, slopes, اور coordinates فوری طور پر calculate ہو کر display ہوتے ہیں
+                Derivative values, slopes, and coordinates are calculated and displayed instantly
               </p>
             </CardContent>
           </Card>
@@ -68,7 +68,7 @@ const Index = () => {
               </div>
               <h3 className="text-2xl font-bold">Learn Step-by-Step</h3>
               <p className="text-base text-muted-foreground leading-relaxed">
-                Calculus concepts کی تفصیلی وضاحت practical examples اور applications کے ساتھ
+                Detailed explanations of calculus concepts with practical examples and applications
               </p>
             </CardContent>
           </Card>
@@ -94,9 +94,9 @@ const Index = () => {
           <div className="space-y-6">
             <h3 className="text-3xl font-bold text-white">🎯 Ready to Master Calculus?</h3>
             <p className="text-white/80 max-w-3xl mx-auto text-lg leading-relaxed">
-              یہ interactive tool calculus concepts کو visual اور intuitive بناتا ہے۔ اسے استعمال کر کے 
-              derivatives کو سمجھیں، tangent lines explore کریں، اور hands-on learning کے ذریعے 
-              mathematical intuition بنائیں۔
+              This interactive tool makes calculus concepts visual and intuitive. Use it to 
+              understand derivatives, explore tangent lines, and build mathematical intuition 
+              through hands-on learning.
             </p>
             <div className="flex flex-wrap justify-center gap-6 text-lg text-white/70">
               <span className="flex items-center gap-2">⚛️ Built with React & TypeScript</span>

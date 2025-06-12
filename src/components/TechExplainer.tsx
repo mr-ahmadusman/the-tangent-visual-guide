@@ -11,7 +11,7 @@ const TechExplainer = () => {
           🚀 Modern Web Technologies Used
         </h2>
         <p className="text-xl text-white/80">
-          یہ project HTML/CSS/Bootstrap سے کہیں زیادہ advanced technologies کے ساتھ بنایا گیا ہے
+          This project is built with much more advanced technologies than HTML/CSS/Bootstrap
         </p>
       </div>
 
@@ -28,7 +28,7 @@ const TechExplainer = () => {
           </CardHeader>
           <CardContent className="space-y-3">
             <p className="text-sm leading-relaxed">
-              <strong>React</strong> ایک powerful JavaScript library ہے جو interactive user interfaces بنانے کے لیے استعمال ہوتی ہے۔
+              <strong>React</strong> is a powerful JavaScript library used for building interactive user interfaces.
             </p>
             <ul className="text-sm space-y-1 list-disc list-inside text-muted-foreground">
               <li>Component-based architecture</li>
@@ -51,7 +51,7 @@ const TechExplainer = () => {
           </CardHeader>
           <CardContent className="space-y-3">
             <p className="text-sm leading-relaxed">
-              <strong>TypeScript</strong> JavaScript کا enhanced version ہے جو type checking فراہم کرتا ہے۔
+              <strong>TypeScript</strong> is an enhanced version of JavaScript that provides type checking.
             </p>
             <ul className="text-sm space-y-1 list-disc list-inside text-muted-foreground">
               <li>Better error detection</li>
@@ -74,7 +74,7 @@ const TechExplainer = () => {
           </CardHeader>
           <CardContent className="space-y-3">
             <p className="text-sm leading-relaxed">
-              <strong>Tailwind CSS</strong> ایک utility-first CSS framework ہے جو Bootstrap سے کہیں زیادہ flexible ہے۔
+              <strong>Tailwind CSS</strong> is a utility-first CSS framework that's much more flexible than Bootstrap.
             </p>
             <ul className="text-sm space-y-1 list-disc list-inside text-muted-foreground">
               <li>Custom design system</li>
@@ -97,7 +97,7 @@ const TechExplainer = () => {
           </CardHeader>
           <CardContent className="space-y-3">
             <p className="text-sm leading-relaxed">
-              <strong>HTML5 Canvas</strong> کا استعمال کر کے mathematical graphs اور interactive visualizations بنائے گئے ہیں۔
+              <strong>HTML5 Canvas</strong> is used to create mathematical graphs and interactive visualizations.
             </p>
             <ul className="text-sm space-y-1 list-disc list-inside text-muted-foreground">
               <li>Real-time graph rendering</li>
@@ -120,7 +120,7 @@ const TechExplainer = () => {
           </CardHeader>
           <CardContent className="space-y-3">
             <p className="text-sm leading-relaxed">
-              <strong>Vite</strong> ایک modern build tool ہے جو development کو تیز اور efficient بناتا ہے۔
+              <strong>Vite</strong> is a modern build tool that makes development fast and efficient.
             </p>
             <ul className="text-sm space-y-1 list-disc list-inside text-muted-foreground">
               <li>Lightning fast hot reload</li>
@@ -143,7 +143,7 @@ const TechExplainer = () => {
           </CardHeader>
           <CardContent className="space-y-3">
             <p className="text-sm leading-relaxed">
-              <strong>Shadcn/UI</strong> modern اور accessible UI components فراہم کرتا ہے جو Bootstrap سے بہتر ہیں۔
+              <strong>Shadcn/UI</strong> provides modern and accessible UI components that are better than Bootstrap.
             </p>
             <ul className="text-sm space-y-1 list-disc list-inside text-muted-foreground">
               <li>Accessible by default</li>
